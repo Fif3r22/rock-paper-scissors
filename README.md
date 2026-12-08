@@ -1,1 +1,3 @@
-# rock-paper-scissors
+# Rock, Paper, Scissors
+
+A friendly duel betwixt you and the computer. Visit the hosted website at https://fif3r22.github.io/rock-paper-scissors to play!

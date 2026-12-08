@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#efe6d3">
+  <title>Rock, Paper, Scissors — The Parlor Game</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/scripts.js" defer></script>
+</head>
+<body>
+  <main class="game-sheet">
+    <header class="masthead">
+      <p class="eyebrow">A game of wit &amp; chance</p>
+      <h1>Rock <span>·</span> Paper <span>·</span> Scissors</h1>
+      <p class="subtitle">A little parlor game for two worthy opponents</p>
+    </header>
+
+    <section class="scoreboard" aria-label="Match score">
+      <div class="score-card"><span class="score-label">You</span><strong id="player-score">0</strong></div>
+      <div class="score-divider" aria-hidden="true">VS</div>
+      <div class="score-card"><span class="score-label">The Computer</span><strong id="computer-score">0</strong></div>
+    </section>
+
+    <section class="reveal-arena" aria-label="Both players' choices">
+      <div class="reveal-side player-reveal" id="player-reveal" data-choice="hand">
+        <span class="reveal-art"><img id="player-image" src="img/hand.svg" alt="Your hand is ready"></span>
+        <span class="reveal-caption" id="player-caption">You</span>
+      </div>
+      <span class="bang-art" aria-hidden="true"><img src="img/bang.svg" alt=""></span>
+      <div class="reveal-side computer-reveal" id="computer-reveal" data-choice="hand">
+        <span class="reveal-art"><img id="computer-image" src="img/hand.svg" alt="Computer is ready"></span>
+        <span class="reveal-caption" id="computer-caption">The computer</span>
+      </div>
+    </section>
+
+    <section class="round" aria-live="polite" aria-atomic="true">
+      <p class="round-kicker" id="round-kicker">Make your choice</p>
+      <h2 id="result">Choose your weapon</h2>
+      <p id="round-detail">The next round awaits.</p>
+    </section>
+
+    <section class="choices" aria-label="Choose rock, paper, or scissors">
+      <button class="choice" type="button" data-choice="rock" aria-label="Choose rock">
+        <span class="art"><img src="img/rock.svg" alt=""></span><span class="choice-name">Rock</span>
+      </button>
+      <button class="choice" type="button" data-choice="paper" aria-label="Choose paper">
+        <span class="art"><img src="img/paper.svg" alt=""></span><span class="choice-name">Paper</span>
+      </button>
+      <button class="choice" type="button" data-choice="scissors" aria-label="Choose scissors">
+        <span class="art"><img src="img/scissors.svg" alt=""></span><span class="choice-name">Scissors</span>
+      </button>
+    </section>
+
+    <footer><span>Choose well, and may fortune favor you.</span><button id="reset" type="button">Begin anew</button></footer>
+  </main>
+</body>
+</html>
